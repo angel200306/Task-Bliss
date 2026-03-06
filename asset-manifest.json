@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Task-Bliss/static/css/main.0965a02b.css",
+    "main.js": "/Task-Bliss/static/js/main.a5d9beb8.js",
+    "index.html": "/Task-Bliss/index.html",
+    "main.0965a02b.css.map": "/Task-Bliss/static/css/main.0965a02b.css.map",
+    "main.a5d9beb8.js.map": "/Task-Bliss/static/js/main.a5d9beb8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0965a02b.css",
+    "static/js/main.a5d9beb8.js"
+  ]
+}
