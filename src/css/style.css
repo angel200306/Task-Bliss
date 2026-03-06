@@ -1,0 +1,56 @@
+body {
+    background: linear-gradient(135deg, #FFFDD0, #D4EFE7);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.task-form input {
+    margin-bottom: 40px;
+    margin-top: 40px;
+    background-color: #FFF6E5;
+    color: #2E2E2E;
+    border-radius: 50px;
+    font-size: 26px;
+    text-align: center;
+}
+
+.task-form button {
+    background-color: #FFB6C1;
+    color: #2E2E2E;
+    border-radius: 50px;
+    font-size: 26px;
+}
+.task-form button:hover {
+    background-color: #FFDDE0;
+}
+
+.task-item {
+    border-bottom: 1px solid #E0E8E0;
+    font-size: 30px;
+}
+
+.task-item:hover {
+    background-color: #F3FCF8;
+}
+
+.task-item .done {
+    color: #8C8C8C;
+}
+
+.task-stats {
+    margin-bottom: 30px;
+    background: #FFFEEA;
+    color: #2E2E2E;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 26px;
+}
+
+.progress-fill {
+    background: #88D8C0;
+    border-radius: 50px;
+    font-size: 26px;
+}
